@@ -1,0 +1,143 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+  font-family: "Cairo", serif;
+}
+
+body {
+  background-color: #222831;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 2rem auto;
+  padding: 0 0.5rem;
+  max-width: 1200px;
+}
+
+.navigation ul {
+  display: flex;
+  list-style-type: none;
+  gap: 2rem;
+}
+
+.navigation a {
+  text-decoration: none;
+  color: #eeeeee;
+}
+
+.navigation a:hover {
+  color: aqua;
+}
+
+hr {
+  opacity: 0.1;
+}
+
+/* ✅ القسم الرئيسي أصبح hero */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 5rem auto;
+  max-width: 1200px;
+  padding: 0 1rem;
+  position: relative;
+}
+
+/* ✅ تنظيم المحتوى النصي */
+.herosub {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.name {
+  font-size: 4rem;
+  color: #eeeeee;
+}
+
+.title {
+  font-size: 4rem;
+  color: #00adb5;
+}
+
+.HeroBtns .cv {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  text-decoration: none;
+  background-color: #00adb5;
+  color: #222831;
+  padding: 0.8rem 1.5rem;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.HeroBtns .cv:hover {
+  background-color: #019ca3;
+  color: #ffffff;
+}
+
+/* ✅ الحاوية البصرية */
+.hero-visual {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ✅ إصلاح حجم الصورة */
+.heroimg {
+  max-width: 100%;
+  height: auto;
+}
+
+/* ✅ تعديل مكان السهم */
+.arrow {
+  position: absolute;
+  left: -5rem;
+  top: 1.5rem;
+  max-width: 60px;
+}
+
+/* ✅ تصميم متجاوب */
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-visual {
+    margin-top: 2rem;
+  }
+
+  .arrow {
+    display: none;
+  }
+
+  .name, .title {
+    font-size: 2.5rem;
+  }
+}
+
+
+.work {
+   color: #00adb5;
+}
+
+.about {
+   color: #eeeeee;
+}
+
+
+.contact {
+   color: red;
+}
